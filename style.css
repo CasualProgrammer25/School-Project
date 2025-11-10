@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+/*body {*/
+/*    background-color: #ffffff;*/
+/*    color: #ffffff;*/
+/*    font-family: 'Poppins', sans-serif;*/
+/*    padding: 0;*/
+/*    margin: 0;*/
+/*}*/
+
+/*.container {*/
+/*    background: linear-gradient(180deg, #21B5FF 0%, #6C10FF 100%);*/
+/*    display: flex;*/
+/*    width: 100%;*/
+/*    height: 832px;*/
+/*    padding: 0;*/
+/*    justify-content: center;*/
+/*    align-items: center;*/
+/*    flex-shrink: 0;*/
+/*    margin: 0;*/
+/*}*/
+
+html, body {
+    margin: 0; /* Removes default margin */
+    padding: 0; /* Removes default padding */
+    width: 100%;
+    height: 100%; /* Ensures the body covers the entire viewport */
+}
+
+.first-container {
+    background: linear-gradient(180deg, #21B5FF 0%, #6C10FF 100%);
+    display: flex;
+    width: 100%;
+    height: 600px;
+    padding-top: 250px;
+    justify-content: flex-start;
+    align-items: center;
+    flex-shrink: 0;
+    margin: 0; /* This is good, but the body/html reset is usually needed too */
+    flex-direction: column;
+}
+
+.first-p {
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-top: 0;
+    width: 844px;
+    height: 120px;
+    flex-shrink: 0;
+    color: #FFF;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: 'Poppins', sans-serif;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 150%; /* 96px */
+    letter-spacing: -1.216px;
+}
+
+.arrow-down {
+    width: 164px;
+    height: 126px;
+    flex-shrink: 0;
+    fill: #C9F3FF;
+}
+
+.arrow {
+    /* Create space between the text (.first-p) and the arrow */
+    margin-top: 200px; /* Adjust this value to control the spacing */
+    /* Ensure it doesn't take up full width unless needed */
+    width: auto;
+}
